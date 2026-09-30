@@ -1,8 +1,11 @@
 import axios from "axios";
 
 // Express is the browser-facing boundary. It resolves the workspace from the
-// JWT and is the only service that talks to MongoDB or the AI service.
-const api = axios.create({ baseURL: import.meta.env.VITE_API_URL || "/api", timeout: 30000 });
+let baseURL = import.meta.env.VITE_API_URL || "/api";
+if (baseURL.startsWith("http") && !baseURL.endsWith("/api")) {
+  baseURL = baseURL.replace(/\/+$/, "") + "/api";
+}
+const api = axios.create({ baseURL, timeout: 30000 });
 
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem("loop_token");

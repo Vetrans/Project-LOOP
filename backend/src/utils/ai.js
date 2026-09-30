@@ -109,6 +109,8 @@ export function classifyFeedbackHeuristic(content, existingThemeNames = []) {
   };
 }
 
+export const classifyFeedback = classifyFeedbackHeuristic;
+
 /* ------------------------------------------------------------------ *
  * AI4 — Voice-of-Customer narrative, now genuinely written by Claude
  * via ai-service. Stats are still pre-computed in report.routes.js

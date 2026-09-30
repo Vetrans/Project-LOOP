@@ -44,7 +44,12 @@ app.add_middleware(
 )
 
 mongo = MongoClient(MONGODB_URI)
-db = mongo.get_default_database()
+try:
+    db = mongo.get_default_database()
+except Exception:
+    db = mongo["loop"]
+if db is None:
+    db = mongo["loop"]
 
 model = None
 
