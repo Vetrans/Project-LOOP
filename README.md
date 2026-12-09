@@ -78,7 +78,7 @@ Claude AI  (classification · report narratives · grounded Q&A)
 | Frontend | React + Vite, Tailwind CSS, React Router, Framer Motion, Recharts | UI, charts, routing, animation |
 | Backend | Node.js + Express, MongoDB + Mongoose, JWT, bcrypt, Zod | Auth, RBAC, API, tenant isolation |
 | AI Service | Python + FastAPI, pymongo, Anthropic SDK | Classification, report narration, grounded Q&A |
-| AI Model | Claude (Anthropic) | All natural-language reasoning |
+| AI Model | Google Gemini | All natural-language reasoning |
 
 ---
 
